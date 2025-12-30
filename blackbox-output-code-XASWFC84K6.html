@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dialysis Talk TV: Educational videos and discussions on dialysis, kidney health, and patient stories.">
+    <meta name="keywords" content="dialysis, kidney health, renal care, patient education, medical talks">
+    <title>Dialysis Talk TV - Educating on Kidney Health</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        header { background-color: #007bff; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        header h1 { margin: 0; font-size: 1.8rem; }
+        nav { display: flex; gap: 1rem; }
+        nav a { color: white; text-decoration: none; padding: 0.5rem; border-radius: 4px; transition: background 0.3s; }
+        nav a:hover { background-color: rgba(255,255,255,0.2); }
+        .hero { background: linear-gradient(to right, #007bff, #0056b3), url('https://via.placeholder.com/1200x400/007bff/ffffff?text=Dialysis+Talk+TV'); background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero h1 { font-size: 3rem; margin: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; margin: 1rem 0; }
+        section { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+        .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .video { background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); overflow: hidden; transition: transform 0.3s; }
+        .video:hover { transform: translateY(-5px); }
+        .video iframe { width: 100%; height: 200px; }
+        .video h3 { padding: 1rem; margin: 0; }
+        .video p { padding: 0 1rem 1rem; }
+        .about { background-color: #e9ecef; border-radius: 8px; }
+        .about h2 { color: #007bff; }
+        form { display: grid; gap: 1rem; max-width: 500px; }
+        input, textarea { padding: 0.75rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+        button { background-color: #007bff; color: white; padding: 0.75rem; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; transition: background 0.3s; }
+        button:hover { background-color: #0056b3; }
+        footer { background-color: #007bff; color: white; text-align: center; padding: 1rem; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } nav { flex-direction: column; gap: 0.5rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dialysis Talk TV</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#videos">Videos</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section id="home" class="hero">
+        <div>
+            <h1>Welcome to Dialysis Talk TV</h1>
+            <p>Empowering patients and families with knowledge on dialysis, kidney health, and life with renal care.</p>
+        </div>
+    </section>
+    
+    <section id="videos">
+        <h2>Featured Videos</h2>
+        <div class="videos">
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/9t9IcNz6wWo" frameborder="0" allowfullscreen></iframe>
+                <h3>What is Dialysis? A Beginner's Guide</h3>
+                <p>Learn the basics of dialysis treatment, including hemodialysis and peritoneal dialysis, from medical experts.</p>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/4Q7I3zZvYfE" frameborder="0" allowfullscreen></iframe>
+                <h3>Patient Stories: Living with Dialysis</h3>
+                <p>Real-life testimonials from dialysis patients sharing their challenges, triumphs, and tips for daily life.</p>
+            </div>
+            <div class="video">
+                <iframe src="https://www.youtube.com/embed/8Z8Z8Z8Z8Z8" frameborder="0" allowfullscreen></iframe>
+                <h3>Latest Advances in Kidney Care</h3>
+                <p>Explore cutting-edge research and innovations in dialysis technology and treatment options.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about" class="about">
+        <h2>About Dialysis Talk TV</h2>
+        <p>Dialysis Talk TV is a dedicated platform for education and support on kidney disease and dialysis. We provide free videos, expert interviews, and community resources to help patients, caregivers, and healthcare professionals navigate renal care. Our mission is to demystify dialysis and promote better health outcomes through informed discussions.</p>
+        <p>Founded in 2023, we collaborate with nephrologists, dietitians, and patient advocates to deliver accurate, compassionate content.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions or suggestions? Reach out!</p>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Dialysis Talk TV. All rights reserved. | Privacy Policy | Terms of Use</p>
+    </footer>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            if (name && email && message) {
+                alert(`Thank you, ${name}! Your message has been sent. We'll respond soon.`);
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+    </script>
+</body>
+</html>
